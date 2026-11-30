@@ -54,7 +54,7 @@ We have designed the tool to fit into every stage of your development workflow.
 
 ### 🔗 Ready to visualize your code?
 
-[![Get Tool](https://img.shields.io/badge/🏛️_GET_TOOL-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/XiwQglrjy8cmSwjM4)
+[![Get Tool](https://img.shields.io/badge/🏛️_GET_TOOL-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/peD7pUwnZ9FRWWCs6)
 
 </div>
 
@@ -83,7 +83,7 @@ Once the command finishes, you will find a beautifully rendered UML diagram in t
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/XiwQglrjy8cmSwjM4)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/peD7pUwnZ9FRWWCs6)
 
 </div>
 
@@ -146,7 +146,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start visualizing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/XiwQglrjy8cmSwjM4)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/peD7pUwnZ9FRWWCs6)
 
 <sub>Crafted with precision and ❤️ by the UML Class Diagram Generator community</sub>
 
